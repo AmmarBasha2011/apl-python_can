@@ -1,0 +1,18 @@
+{
+  "name": "python_can",
+  "version": "1.0.0",
+  "title": "مكتبة python_can للغة APL",
+  "description": "ناقل CAN. كلمات عربية للغة APL تلف حزمة can.",
+  "entry": "python_can_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-can"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "python_can"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-python_can"
+}
